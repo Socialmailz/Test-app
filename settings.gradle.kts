@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "sampl"
+rootProject.name = "AppMelt"
 
 include(":app")

@@ -1,6 +1,6 @@
 {
-  "name": "sampl",
-  "description": "A sample testing application with interactive UI controls, unit test simulations, input validation, and component diagnostics.",
+  "name": "AppMelt",
+  "description": "Lightweight mobile Android project builder. Import projects from ZIP or storage, manage build runtimes on-demand, and build APKs/AABs directly on your phone without a terminal.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
